@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Snowlight Village</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<div id="app">
+<header><h1>Snowlight Village</h1><p>Drag to spin the village. Tap to play.</p></header>
+<p id="err" hidden>The 3D village couldn't load. Check your connection and reload the page.</p>
+<div id="dock">
+  <div id="card" aria-live="polite"></div>
+  <div class="row" id="colors" aria-label="Bauble color"></div>
+  <div class="row">
+    <button id="bTree" aria-pressed="true">Decorate</button>
+    <button id="bGift" aria-pressed="false">Presents</button>
+    <button id="bBall" aria-pressed="false">Snowball game</button>
+    <button id="bMusic" aria-pressed="false">Jingle Bells</button>
+    <button id="bSanta">Call Santa</button>
+  </div>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</html>

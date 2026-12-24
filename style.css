@@ -1,0 +1,24 @@
+body{margin:0}[hidden]{display:none!important}*{box-sizing:border-box}
+/* layout: full-screen 3D village, title on top, play tools along the bottom */
+:root{--night:#0b1640;--snow:#f4f8ff;--berry:#e8364f;--pine:#1f8a5b;--gold:#ffd166;--panel:rgba(14,24,62,.86);color-scheme:dark;
+--display:"Mountains of Christmas",Georgia,serif;--body:Nunito,system-ui,sans-serif}
+html,body{height:100%;overflow:hidden}
+body{margin:0;background:var(--night);color:var(--snow);font-family:var(--body);font-weight:600;user-select:none;-webkit-user-select:none}
+#app{position:relative;height:100%}
+canvas{position:absolute;inset:0;touch-action:none;display:block}
+header,#dock{position:absolute;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));text-align:center;pointer-events:none}
+header{top:10px}
+h1{margin:0;font:700 clamp(30px,8vw,56px)/1.05 var(--display);color:var(--gold);text-shadow:0 3px 0 #7a1f2e,0 0 24px rgba(255,209,102,.45)}
+header p{margin:2px 0 0;font-size:13px;text-shadow:0 1px 4px #000}
+#dock{bottom:12px;display:flex;flex-direction:column;gap:8px;align-items:center}
+#dock>*{pointer-events:auto}
+#card{background:var(--panel);border:2px solid var(--gold);border-radius:18px;padding:10px 16px;max-width:440px;font-size:15px;line-height:1.4}
+#card b{display:block;font:700 22px var(--display);color:var(--gold)}
+.row{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+button{font:800 14px var(--body);color:var(--snow);background:var(--panel);border:2px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 14px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--berry);border-color:var(--snow)}
+button:focus-visible{outline:3px solid var(--gold)}
+button:active{transform:scale(.94)}
+.dot{width:34px;height:34px;padding:0;border-width:3px}
+.dot[aria-pressed="true"]{border-color:#fff;transform:scale(1.15)}
+#err{position:absolute;top:45%;width:100%;text-align:center}
